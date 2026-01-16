@@ -4,7 +4,7 @@
 
 ### Overview
 
-In the HAP Computational Thinking stations, you traced through the Secret Number Game and discovered an infinite loop bug. This assignment gives you practice with that same skill—tracing code to find bugs—but now you'll also fix them.
+In the [HAP Computational Thinking](https://hap-computational-thinking.netlify.app/) stations, you traced through the Secret Number Game and discovered an infinite loop bug. This assignment gives you practice with that same skill—tracing code to find bugs—but now you'll also fix them.
 
 You'll debug three pseudocode programs, each with a different type of bug. For each one, you'll trace through the code, identify the problem, fix it, and download the corrected flowchart.
 
